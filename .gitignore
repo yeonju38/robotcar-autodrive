@@ -1,0 +1,8 @@
+__pycache__/
+*.pt
+*.cache
+runs/
+dataset_*/
+drive_debug/
+_backup_*/
+.ruff_cache/
